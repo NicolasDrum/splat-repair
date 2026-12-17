@@ -18,7 +18,7 @@
     "esbuild": "^0.28.2",
     "playcanvas": "^2.23.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   },
   "main": "dist/electron/main.mjs"
 }
